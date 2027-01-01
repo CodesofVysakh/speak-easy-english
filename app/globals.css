@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font:
+        17px/1.5 system-ui,
+        sans-serif;
+    background: #f6f5f1;
+    color: #1d2b28;
+}
+main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 16px;
+}
+h1 {
+    margin-bottom: 0;
+}
+.setup,
+.setup label,
+footer,
+.fix {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.setup {
+    gap: 14px;
+}
+.setup .row {
+    flex-direction: row;
+    align-items: center;
+}
+input,
+select,
+button {
+    font: inherit;
+    padding: 10px 12px;
+    border: 1px solid #c7ccc6;
+    border-radius: 10px;
+    background: #fff;
+    color: inherit;
+}
+button {
+    cursor: pointer;
+}
+button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+.primary {
+    background: #0f6b5c;
+    border-color: #0f6b5c;
+    color: #fff;
+    font-weight: 600;
+    padding: 14px;
+}
+.primary.on {
+    background: #b3372f;
+    border-color: #b3372f;
+}
+.chat {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+}
+section {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 0;
+}
+.msg {
+    max-width: 88%;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: #fff;
+}
+.msg p {
+    margin: 0 0 6px;
+}
+.msg.user {
+    margin-left: auto;
+    background: #dcefe9;
+}
+.msg button,
+details button {
+    font-size: 14px;
+    padding: 6px 10px;
+    margin: 4px 6px 0 0;
+}
+.fix {
+    background: #fff4d6;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 6px 0;
+    font-size: 15px;
+}
+.summary {
+    background: #fff;
+    padding: 16px;
+    border-radius: 14px;
+}
+footer form {
+    display: flex;
+    gap: 8px;
+}
+footer input {
+    flex: 1;
+    min-width: 0;
+}
+.status {
+    text-align: center;
+    color: #5d6b67;
+}
+.error {
+    color: #b3372f;
+    margin: 0;
+}
+.about {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 16px;
+}
+.about h2 {
+    font-size: 22px;
+}
+.about h3 {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+main.chat ~ .about {
+    display: none;
+}
+
+/* Site header and footer */
+.wrap {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+.site-header {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #fff;
+    border-bottom: 1px solid #e2e4df;
+}
+.site-header .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    color: inherit;
+    text-decoration: none;
+}
+.site-header nav {
+    display: flex;
+    gap: 16px;
+}
+.site-header nav a {
+    color: #0f6b5c;
+    text-decoration: none;
+    font-size: 15px;
+}
+.site-footer {
+    gap: 0;
+    margin-top: 32px;
+    padding: 28px 0 16px;
+    background: #12312b;
+    color: #e6efec;
+}
+.site-footer .wrap:first-child {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.site-footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.site-footer a {
+    color: inherit;
+}
+.site-footer nav a {
+    text-decoration: none;
+}
+.site-footer a:hover,
+.site-header nav a:hover {
+    text-decoration: underline;
+}
+.site-footer p {
+    margin: 8px 0 0;
+    font-size: 15px;
+}
+.site-footer .small {
+    margin-top: 20px;
+    font-size: 13px;
+    opacity: 0.75;
+}
+.about h2 {
+    scroll-margin-top: 70px;
+}
+body:has(main.chat) .site-header,
+body:has(main.chat) .site-footer {
+    display: none;
+}
