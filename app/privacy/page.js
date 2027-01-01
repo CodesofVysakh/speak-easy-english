@@ -1,6 +1,6 @@
 import { SiteHeader, SiteFooter } from "../SiteChrome";
 
-const CONTACT = "your-email@example.com"; // change this before publishing
+const CONTACT = "supportme.hello@gmail.com"; 
 
 export const metadata = { title: "Privacy policy: Speak Easy" };
 

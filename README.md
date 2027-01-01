@@ -2,9 +2,9 @@
 
 An AI English tutor for beginners who learn best by speaking one on one, with typing when needed.
 
-**Live site:** https://your-project.vercel.app
+**Live site:** https://speak-easy-english.vercel.app/
 
-<img src="docs/screenshot.png" alt="Speak Easy start screen" width="320">
+<img src="app/docs/screenshot.png" alt="Speak Easy start screen" width="320">
 
 ## Features
 - Speak or type, and hear the tutor reply

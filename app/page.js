@@ -5,6 +5,7 @@ import { SITE_URL, DESCRIPTION } from '../lib/site';
 export const metadata = { alternates: { canonical: '/' } };
 
 const FAQ = [
+  ['Is Speak Easy free?', 'Yes. You can practise for free without creating an account.'],
   ['Who is this English tutor for?', 'Beginners who want to learn by speaking: students, job seekers, homemakers and anyone who feels shy about talking in English.'],
   ['Do I need to speak well already?', 'No. Choose "complete beginner". The tutor uses short, simple sentences and suggests answers when you are stuck.'],
   ['Can I get help in my own language?', 'Yes. Enter your language, such as Tamil, Hindi, Telugu, Kannada or Malayalam, to see hints in it. AI translations can have mistakes.'],
@@ -21,6 +22,8 @@ const schema = {
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
   inLanguage: 'en',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
 };
 
 export default function Page() {
