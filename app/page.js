@@ -1,6 +1,7 @@
 import Tutor from './Tutor';
 import { SiteHeader, SiteFooter } from './SiteChrome';
 import { SITE_URL, DESCRIPTION } from '../lib/site';
+import { Analytics } from "@vercel/analytics/next"
 
 export const metadata = { alternates: { canonical: '/' } };
 
@@ -29,6 +30,7 @@ const schema = {
 export default function Page() {
   return (
     <>
+      <Analytics />
       <SiteHeader />
       <Tutor />
       <article className="about">
